@@ -77,6 +77,7 @@ public class Autonomous_Limelight extends LinearOpMode {
             back_left.setPower(0);
             front_left.setPower(0);
 
+
             //shows certain data on the control hub
 
             telemetry.addData("Time", game_time.seconds());
